@@ -1,0 +1,86 @@
+{
+  "name": "Little Learner World",
+  "short_name": "LittleLearner",
+  "description": "A colorful, interactive educational game for babies and toddlers (ages 1-3)",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "theme_color": "#FF6B6B",
+  "background_color": "#87CEEB",
+  "scope": "./",
+  "lang": "en",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23FF6B6B'/%3E%3Cstop offset='50%25' style='stop-color:%234ECDC4'/%3E%3Cstop offset='100%25' style='stop-color:%2345B7D1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='192' height='192' rx='24' fill='url(%23grad)'/%3E%3Ctext x='96' y='120' font-family='Arial' font-size='80' text-anchor='middle' fill='white'%3E🧒%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23FF6B6B'/%3E%3Cstop offset='50%25' style='stop-color:%234ECDC4'/%3E%3Cstop offset='100%25' style='stop-color:%2345B7D1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='64' fill='url(%23grad)'/%3E%3Ctext x='256' y='320' font-family='Arial' font-size='200' text-anchor='middle' fill='white'%3E🧒%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23FFE5B4'/%3E%3Cstop offset='50%25' style='stop-color:%23FFCCCB'/%3E%3Cstop offset='100%25' style='stop-color:%23E6E6FA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1280' height='720' fill='url(%23bg)'/%3E%3Ctext x='640' y='200' font-family='Comic Sans MS' font-size='60' font-weight='bold' text-anchor='middle' fill='%23FF6B6B'%3E🧒 Little Learner World 🌈%3C/text%3E%3Ctext x='640' y='300' font-family='Comic Sans MS' font-size='30' text-anchor='middle' fill='%23333'%3EInteractive Learning for Babies %26 Toddlers%3C/text%3E%3Ctext x='320' y='450' font-family='Arial' font-size='80' text-anchor='middle'%3E🔤%3C/text%3E%3Ctext x='640' y='450' font-family='Arial' font-size='80' text-anchor='middle'%3E🔢%3C/text%3E%3Ctext x='960' y='450' font-family='Arial' font-size='80' text-anchor='middle'%3E🐒%3C/text%3E%3Ctext x='320' y='500' font-family='Comic Sans MS' font-size='20' text-anchor='middle' fill='%23333'%3EAlphabets%3C/text%3E%3Ctext x='640' y='500' font-family='Comic Sans MS' font-size='20' text-anchor='middle' fill='%23333'%3ENumbers%3C/text%3E%3Ctext x='960' y='500' font-family='Comic Sans MS' font-size='20' text-anchor='middle' fill='%23333'%3EAnimals%3C/text%3E%3C/svg%3E",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    }
+  ],
+  "features": [
+    "Cross Platform",
+    "Touch Optimized",
+    "Educational Content",
+    "Multilingual Support",
+    "Offline Capable",
+    "Child Safe"
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "shortcuts": [
+    {
+      "name": "English Alphabets",
+      "short_name": "ABC",
+      "description": "Learn English alphabets A-Z",
+      "url": "./index.html?chapter=1",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='12' fill='%23FF6B6B'/%3E%3Ctext x='48' y='65' font-family='Arial' font-size='40' text-anchor='middle' fill='white'%3E🔤%3C/text%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Numbers",
+      "short_name": "123",
+      "description": "Learn numbers 1-20",
+      "url": "./index.html?chapter=3",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='12' fill='%234ECDC4'/%3E%3Ctext x='48' y='65' font-family='Arial' font-size='40' text-anchor='middle' fill='white'%3E🔢%3C/text%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Animals",
+      "short_name": "Animals",
+      "description": "Meet friendly animals",
+      "url": "./index.html?chapter=4",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='12' fill='%2345B7D1'/%3E%3Ctext x='48' y='65' font-family='Arial' font-size='40' text-anchor='middle' fill='white'%3E🐒%3C/text%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

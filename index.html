@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <meta name="description" content="Little Learner World - A colorful, interactive educational game for babies and toddlers (ages 1-3) featuring alphabets, numbers, animals, and more!">
+    <meta name="keywords" content="baby learning, toddler games, educational app, alphabets, numbers, animals, tamil, english, interactive learning">
+    <meta name="author" content="Little Learner World Team">
+    <meta name="theme-color" content="#FF6B6B">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Little Learner">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Little Learner World - Educational Game for Babies</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23FF6B6B'/%3E%3Cstop offset='50%25' style='stop-color:%234ECDC4'/%3E%3Cstop offset='100%25' style='stop-color:%2345B7D1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='192' height='192' rx='24' fill='url(%23grad)'/%3E%3Ctext x='96' y='120' font-family='Arial' font-size='80' text-anchor='middle' fill='white'%3E🧒%3C/text%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E🧒%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <div id="gameContainer">
+        <!-- Loading Screen -->
+        <div id="loadingScreen" class="screen active">
+            <div class="loading-content">
+                <h1 class="game-title">🧒 Little Learner World 🌈</h1>
+                <div class="loading-spinner"></div>
+                <p>Loading magical learning adventures...</p>
+            </div>
+        </div>
+
+        <!-- Main Menu -->
+        <div id="mainMenu" class="screen">
+            <div class="menu-background">
+                <h1 class="game-title">🧒 Little Learner World</h1>
+                <div class="language-toggle">
+                    <button id="langEnglish" class="lang-btn active">English</button>
+                    <button id="langTamil" class="lang-btn">தமிழ்</button>
+                </div>
+                <div class="chapter-grid">
+                    <button class="chapter-btn" data-chapter="1">
+                        <div class="chapter-icon">🔤</div>
+                        <div class="chapter-title">English Alphabets</div>
+                    </button>
+                    <button class="chapter-btn" data-chapter="2">
+                        <div class="chapter-icon">🅰️</div>
+                        <div class="chapter-title">Tamil Alphabets</div>
+                    </button>
+                    <button class="chapter-btn" data-chapter="3">
+                        <div class="chapter-icon">🔢</div>
+                        <div class="chapter-title">Numbers 1-20</div>
+                    </button>
+                    <button class="chapter-btn" data-chapter="4">
+                        <div class="chapter-icon">🐒</div>
+                        <div class="chapter-title">Animals</div>
+                    </button>
+                    <button class="chapter-btn" data-chapter="5">
+                        <div class="chapter-icon">🚂</div>
+                        <div class="chapter-title">Vehicles & Things</div>
+                    </button>
+                    <button class="chapter-btn" data-chapter="6">
+                        <div class="chapter-icon">➗</div>
+                        <div class="chapter-title">Baby Maths</div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="screen">
+            <div class="game-header">
+                <button id="homeBtn" class="nav-btn">🏠 Home</button>
+                <div class="chapter-info">
+                    <span id="chapterTitle">Chapter 1</span>
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="nav-controls">
+                    <button id="prevBtn" class="nav-btn">⬅️</button>
+                    <button id="nextBtn" class="nav-btn">➡️</button>
+                </div>
+            </div>
+            
+            <div class="game-content">
+                <canvas id="gameCanvas"></canvas>
+                <div id="gameUI" class="game-ui"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="backgroundMusic" loop>
+        <source src="audio/background.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="clickSound">
+        <source src="audio/click.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="successSound">
+        <source src="audio/success.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="pronunciationAudio">
+        <source src="" type="audio/mpeg">
+    </audio>
+
+    <script src="js/game.js"></script>
+    <script src="js/chapters.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
